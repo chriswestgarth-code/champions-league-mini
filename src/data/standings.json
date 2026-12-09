@@ -1,5 +1,125 @@
 [
   {
+    "managerName": "Charlie",
+    "w": 11,
+    "d": 5,
+    "cs": 4,
+    "rc": 2,
+    "pts": 40,
+    "teams": [
+      {
+        "pot": 1,
+        "name": "PSG",
+        "code": "PSG",
+        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/9847.png",
+        "w": 4,
+        "d": 2,
+        "l": 0,
+        "cs": 1,
+        "rc": 0,
+        "pts": 15
+      },
+      {
+        "pot": 2,
+        "name": "Dortmund",
+        "code": "BVB",
+        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/9789.png",
+        "w": 3,
+        "d": 1,
+        "l": 1,
+        "cs": 0,
+        "rc": 0,
+        "pts": 10
+      },
+      {
+        "pot": 3,
+        "name": "Bodø/Glimt",
+        "code": "BOD",
+        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/8402.png",
+        "w": 2,
+        "d": 1,
+        "l": 2,
+        "cs": 3,
+        "rc": 1,
+        "pts": 9
+      },
+      {
+        "pot": 4,
+        "name": "Viking",
+        "code": "VIK",
+        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/8422.png",
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "cs": 0,
+        "rc": 1,
+        "pts": 6
+      }
+    ],
+    "rank": 1,
+    "rankDelta": 1
+  },
+  {
+    "managerName": "Sam",
+    "w": 10,
+    "d": 5,
+    "cs": 5,
+    "rc": 1,
+    "pts": 39,
+    "teams": [
+      {
+        "pot": 1,
+        "name": "Arsenal",
+        "code": "ARS",
+        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/9825.png",
+        "w": 3,
+        "d": 2,
+        "l": 0,
+        "cs": 2,
+        "rc": 0,
+        "pts": 13
+      },
+      {
+        "pot": 2,
+        "name": "Aston Villa",
+        "code": "AVL",
+        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/10252.png",
+        "w": 3,
+        "d": 1,
+        "l": 2,
+        "cs": 1,
+        "rc": 0,
+        "pts": 11
+      },
+      {
+        "pot": 3,
+        "name": "Galatasaray",
+        "code": "GAL",
+        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/8637.png",
+        "w": 3,
+        "d": 1,
+        "l": 2,
+        "cs": 2,
+        "rc": 0,
+        "pts": 12
+      },
+      {
+        "pot": 4,
+        "name": "Slavia Praha",
+        "code": "SLA",
+        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/8490.png",
+        "w": 1,
+        "d": 1,
+        "l": 4,
+        "cs": 0,
+        "rc": 1,
+        "pts": 3
+      }
+    ],
+    "rank": 2,
+    "rankDelta": 1
+  },
+  {
     "managerName": "Theo",
     "w": 11,
     "d": 1,
@@ -56,136 +176,76 @@
         "pts": 13
       }
     ],
-    "rank": 1,
-    "rankDelta": 0
+    "rank": 3,
+    "rankDelta": -2
   },
   {
-    "managerName": "Charlie",
-    "w": 10,
-    "d": 4,
+    "managerName": "Wilson",
+    "w": 9,
+    "d": 5,
     "cs": 4,
     "rc": 2,
-    "pts": 36,
-    "teams": [
-      {
-        "pot": 1,
-        "name": "PSG",
-        "code": "PSG",
-        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/9847.png",
-        "w": 4,
-        "d": 1,
-        "l": 0,
-        "cs": 1,
-        "rc": 0,
-        "pts": 14
-      },
-      {
-        "pot": 2,
-        "name": "Dortmund",
-        "code": "BVB",
-        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/9789.png",
-        "w": 3,
-        "d": 1,
-        "l": 1,
-        "cs": 0,
-        "rc": 0,
-        "pts": 10
-      },
-      {
-        "pot": 3,
-        "name": "Bodø/Glimt",
-        "code": "BOD",
-        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/8402.png",
-        "w": 2,
-        "d": 1,
-        "l": 2,
-        "cs": 3,
-        "rc": 1,
-        "pts": 9
-      },
-      {
-        "pot": 4,
-        "name": "Viking",
-        "code": "VIK",
-        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/8422.png",
-        "w": 1,
-        "d": 1,
-        "l": 3,
-        "cs": 0,
-        "rc": 1,
-        "pts": 3
-      }
-    ],
-    "rank": 2,
-    "rankDelta": 0
-  },
-  {
-    "managerName": "Sam",
-    "w": 9,
-    "d": 3,
-    "cs": 5,
-    "rc": 1,
     "pts": 34,
     "teams": [
       {
         "pot": 1,
-        "name": "Arsenal",
-        "code": "ARS",
-        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/9825.png",
-        "w": 3,
-        "d": 2,
-        "l": 0,
-        "cs": 2,
+        "name": "Barcelona",
+        "code": "BAR",
+        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/8634.png",
+        "w": 5,
+        "d": 0,
+        "l": 1,
+        "cs": 1,
         "rc": 0,
-        "pts": 13
+        "pts": 16
       },
       {
         "pot": 2,
-        "name": "Aston Villa",
-        "code": "AVL",
-        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/10252.png",
-        "w": 3,
-        "d": 0,
-        "l": 2,
-        "cs": 1,
-        "rc": 0,
-        "pts": 10
-      },
-      {
-        "pot": 3,
-        "name": "Galatasaray",
-        "code": "GAL",
-        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/8637.png",
-        "w": 3,
-        "d": 0,
+        "name": "Roma",
+        "code": "ROM",
+        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
+        "w": 1,
+        "d": 3,
         "l": 2,
         "cs": 2,
         "rc": 0,
-        "pts": 11
+        "pts": 8
+      },
+      {
+        "pot": 3,
+        "name": "Napoli",
+        "code": "NAP",
+        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/9875.png",
+        "w": 2,
+        "d": 1,
+        "l": 3,
+        "cs": 0,
+        "rc": 1,
+        "pts": 6
       },
       {
         "pot": 4,
-        "name": "Slavia Praha",
-        "code": "SLA",
-        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/8490.png",
-        "w": 0,
+        "name": "AEK Athens",
+        "code": "AEK",
+        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/9860.png",
+        "w": 1,
         "d": 1,
         "l": 4,
-        "cs": 0,
+        "cs": 1,
         "rc": 1,
-        "pts": 0
+        "pts": 4
       }
     ],
-    "rank": 3,
-    "rankDelta": 0
+    "rank": 4,
+    "rankDelta": 3
   },
   {
     "managerName": "Matt",
     "w": 8,
-    "d": 4,
-    "cs": 6,
+    "d": 5,
+    "cs": 7,
     "rc": 2,
-    "pts": 32,
+    "pts": 34,
     "teams": [
       {
         "pot": 1,
@@ -194,7 +254,7 @@
         "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/9823.png",
         "w": 2,
         "d": 2,
-        "l": 1,
+        "l": 2,
         "cs": 2,
         "rc": 1,
         "pts": 9
@@ -205,11 +265,11 @@
         "code": "SCP",
         "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/9768.png",
         "w": 3,
-        "d": 1,
+        "d": 2,
         "l": 1,
-        "cs": 2,
+        "cs": 3,
         "rc": 0,
-        "pts": 12
+        "pts": 14
       },
       {
         "pot": 3,
@@ -236,16 +296,16 @@
         "pts": 7
       }
     ],
-    "rank": 4,
-    "rankDelta": 0
+    "rank": 5,
+    "rankDelta": -1
   },
   {
     "managerName": "Westy",
     "w": 9,
-    "d": 2,
+    "d": 4,
     "cs": 6,
     "rc": 4,
-    "pts": 31,
+    "pts": 33,
     "teams": [
       {
         "pot": 1,
@@ -265,11 +325,11 @@
         "code": "MUN",
         "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
         "w": 2,
-        "d": 1,
+        "d": 2,
         "l": 2,
         "cs": 1,
         "rc": 3,
-        "pts": 5
+        "pts": 6
       },
       {
         "pot": 3,
@@ -277,11 +337,11 @@
         "code": "RBL",
         "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/178475.png",
         "w": 2,
-        "d": 0,
+        "d": 1,
         "l": 3,
         "cs": 1,
         "rc": 0,
-        "pts": 7
+        "pts": 8
       },
       {
         "pot": 4,
@@ -296,8 +356,8 @@
         "pts": 8
       }
     ],
-    "rank": 5,
-    "rankDelta": 0
+    "rank": 6,
+    "rankDelta": -1
   },
   {
     "managerName": "Antoine",
@@ -338,7 +398,7 @@
         "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/10235.png",
         "w": 1,
         "d": 0,
-        "l": 4,
+        "l": 5,
         "cs": 0,
         "rc": 0,
         "pts": 3
@@ -356,67 +416,7 @@
         "pts": 3
       }
     ],
-    "rank": 6,
-    "rankDelta": 0
-  },
-  {
-    "managerName": "Wilson",
-    "w": 7,
-    "d": 3,
-    "cs": 3,
-    "rc": 2,
-    "pts": 25,
-    "teams": [
-      {
-        "pot": 1,
-        "name": "Barcelona",
-        "code": "BAR",
-        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/8634.png",
-        "w": 4,
-        "d": 0,
-        "l": 1,
-        "cs": 1,
-        "rc": 0,
-        "pts": 13
-      },
-      {
-        "pot": 2,
-        "name": "Roma",
-        "code": "ROM",
-        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/8686.png",
-        "w": 1,
-        "d": 2,
-        "l": 2,
-        "cs": 1,
-        "rc": 0,
-        "pts": 6
-      },
-      {
-        "pot": 3,
-        "name": "Napoli",
-        "code": "NAP",
-        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/9875.png",
-        "w": 1,
-        "d": 1,
-        "l": 3,
-        "cs": 0,
-        "rc": 1,
-        "pts": 3
-      },
-      {
-        "pot": 4,
-        "name": "AEK Athens",
-        "code": "AEK",
-        "badge": "https://images.fotmob.com/image_resources/logo/teamlogo/9860.png",
-        "w": 1,
-        "d": 0,
-        "l": 4,
-        "cs": 1,
-        "rc": 1,
-        "pts": 3
-      }
-    ],
     "rank": 7,
-    "rankDelta": 0
+    "rankDelta": -1
   }
 ]
